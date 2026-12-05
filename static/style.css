@@ -41,9 +41,15 @@ body {
     gap: 1rem;
 }
 
+/* The wordmark sits on the ink top bar and footer, so it is Pure White there.
+   Set on the logo itself rather than inherited from the bar's Off-White text. */
+.dg-wordmark {
+    color: #FFFFFF;
+}
+
 .topbar__logo {
     display: block;
-    height: 22px;
+    height: 32px;
     width: auto;
 }
 
@@ -832,7 +838,7 @@ body {
     margin: 0;
 }
 
-.footer__text img {
+.footer__text .dg-wordmark {
     height: 16px;
     width: auto;
     display: block;
